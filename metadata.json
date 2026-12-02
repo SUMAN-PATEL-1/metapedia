@@ -1,0 +1,8 @@
+{
+  "name": "Wikipedia — The Open Encyclopedia",
+  "description": "An editorial-grade Wikipedia reader and knowledge explorer with live multilingual search, museum-grade typography, curatorial infoboxes, hover link previews, and historical almanacs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
